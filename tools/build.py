@@ -314,12 +314,12 @@ def year(mobile):
     headline = "Most of what I build is private."
     sub = "So the repositories on this page show very little of it. This is the activity behind them."
     stats = [
-        (f"{total:,}", "contributions in the last year"),
+        (f"{total // 100 * 100:,}+", "contributions in the last year"),
         (f"{share}%", "of them in private repositories"),
         ("2", "products designed, built and launched"),
         ("8,000+", "automated tests guarding them"),
     ]
-    desc = f"{headline} {total:,} contributions in the last year, {share}% of them in private repositories."
+    desc = f"{headline} More than {total // 100 * 100:,} contributions in the last year, {share}% of them in private repositories."
     if not mobile:
         doc = Doc(880, 404, "The last 12 months", desc)
         doc.add(kicker(doc, "The last 12 months", 44, 52))
