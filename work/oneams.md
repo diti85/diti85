@@ -38,9 +38,6 @@ Most associations are run by volunteers juggling spreadsheets, payment apps and 
 
 ## In numbers
 
-| | |
-|---|---|
-| Commits | 1,600+ |
-| Automated tests | 4,500+ |
-| Database migrations | 144 |
-| Stack | Next.js, TypeScript, Postgres, Drizzle, Claude API, Stripe Connect, a WordPress plugin in PHP |
+1,600+ commits, 4,500+ automated tests, 144 database migrations.
+
+**Stack:** Next.js, TypeScript, Postgres, Drizzle, Claude API, Stripe Connect, a WordPress plugin in PHP.

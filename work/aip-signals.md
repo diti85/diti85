@@ -40,10 +40,6 @@ Sales tools can tell you which software a company runs. They can't tell you that
 
 ## In numbers
 
-| | |
-|---|---|
-| IRS records screened | 1.9M |
-| Associations mapped | 127,000+ |
-| Commits | 1,200+ |
-| Automated tests | 4,000+ |
-| Stack | Python, FastAPI, SQLAlchemy, Postgres, Playwright, React, Stripe |
+1.9M IRS records screened, 127,000+ associations mapped, 1,200+ commits, 4,000+ automated tests.
+
+**Stack:** Python, FastAPI, SQLAlchemy, Postgres, Playwright, React, Stripe.
